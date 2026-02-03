@@ -287,8 +287,8 @@ export const people = [
 export const blogcard = [
     {
         id:1,
-        author : "Abdullah Assi",
-        date: "1-Sep-2023",
+        author : "Aakash Kumar",
+        date: "1-Sep-2024",
         title: "What Do You Think About Cheese Pizza Recipes?",
         desc: "Financial experts support or help you to to find out which way you can raise your funds",
         pic :  blog1,
@@ -296,8 +296,8 @@ export const blogcard = [
     },
     {
         id:2,
-        author : "Abdullah Assi",
-        date: "1-Sep-2023",
+        author : "Aakash Kumar",
+        date: "1-Sep-2024",
         title: "What Do You Think About Cheese Pizza Recipes?",
         desc: "Financial experts support or help you to to find out which way you can raise your funds",
         pic :  blog2,
@@ -305,8 +305,8 @@ export const blogcard = [
     },
     {
         id:3,
-        author : "Abdullah Assi",
-        date: "1-Sep-2023",
+        author : "Aakash Kumar",
+        date: "1-Sep-2024",
         title: "What Do You Think About Cheese Pizza Recipes?",
         desc: "Financial experts support or help you to to find out which way you can raise your funds",
         pic :  blog3,
